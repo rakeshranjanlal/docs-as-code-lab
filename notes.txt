@@ -1,0 +1,2 @@
+My Docs-as-Code learning log.
+Day 1: Installed tools and started Git.
