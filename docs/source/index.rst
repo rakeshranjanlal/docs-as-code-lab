@@ -16,4 +16,6 @@ documentation for details.
    :caption: Contents:
 
    intro
+   commands
+   vehicle_display
 
