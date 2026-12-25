@@ -1,6 +1,6 @@
 # Learning Docs As Code
 ## This is to create section under title
-** This is bold word ** 'Inline command'
+**This is bold word** `Inline command`
 ## Tools I am learning
 - Git
 - Github
