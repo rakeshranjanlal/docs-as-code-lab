@@ -11,3 +11,6 @@
 |Git|Version control|
 |Github|Repositories|
 |VS Code|Editor|
+
+## Level-2 Heading
+[Clickable Link](https:\\www.gemini.com)
