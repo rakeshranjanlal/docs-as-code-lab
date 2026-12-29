@@ -27,6 +27,7 @@ System Requirements
    :id: SYS_DISP_001
    :status: open
    :tags: display; speedometer
+   :links: STK_DISP_001
 
    The instrument cluster shall read vehicle speed from the CAN bus
    and refresh the speedometer display within 100 ms.
@@ -35,6 +36,7 @@ System Requirements
    :id: SYS_DISP_002
    :status: open
    :tags: display; warning
+   :links: STK_DISP_002
 
    The instrument cluster shall illuminate the red brake warning icon
    within 500 ms when the brake fluid sensor reports a low-level fault.
@@ -46,6 +48,7 @@ Test Specifications
    :id: TST_DISP_001
    :status: open
    :tags: test; speedometer
+   :links: SYS_DISP_001
 
    Inject simulated CAN speed signals at 60 km/h and verify the display
    updates within 100 ms using a high-speed camera.
@@ -54,6 +57,7 @@ Test Specifications
    :id: TST_DISP_002
    :status: open
    :tags: test; warning
+   :links: SYS_DISP_002
 
    Simulate a low brake fluid sensor signal and confirm the red brake
    warning icon turns on within 500 ms.

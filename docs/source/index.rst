@@ -20,4 +20,5 @@ documentation for details.
    vehicle_display
    display_notes
    display_requirements
+   traceability
 
