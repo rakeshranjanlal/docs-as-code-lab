@@ -18,4 +18,5 @@ documentation for details.
    intro
    commands
    vehicle_display
+   display_notes
 
