@@ -19,4 +19,5 @@ documentation for details.
    commands
    vehicle_display
    display_notes
+   display_requirements
 
