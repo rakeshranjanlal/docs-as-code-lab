@@ -56,6 +56,8 @@ System Requirements
    :tags: display; lighting
    :links: STK_DISP_001
 
+   The display shall automatically dim to 30% brightness when headlights turn on.
+
 .. sys_req:: Low Fuel Indicator
    :id: SYS_DISP_004
    :status: open
