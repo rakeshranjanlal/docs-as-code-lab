@@ -1,0 +1,4 @@
+sphinx
+sphinx-needs
+myst-parser
+furo
