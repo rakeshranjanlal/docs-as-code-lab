@@ -45,6 +45,7 @@ System Requirements
    :id: SYS_DISP_003
    :status: open
    :tags: display; lighting
+   :links: STK_DISP_001
 
    The display shall automatically dim to 30% brightness when headlights turn on.
 
