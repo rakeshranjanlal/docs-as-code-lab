@@ -26,3 +26,18 @@ exclude_patterns = []
 
 html_theme = 'furo'
 html_static_path = ['_static']
+
+
+# --- Sphinx-Needs Automotive Configuration ---
+needs_types = [
+    dict(directive="stkh_req",  title="Stakeholder Requirement", prefix="STK_", color="#BFD8D2", style="node"),
+    dict(directive="sys_req",   title="System Requirement",      prefix="SYS_", color="#FEDCD2", style="node"),
+    dict(directive="test_spec", title="Test Specification",      prefix="TST_", color="#DF744A", style="node"),
+]
+
+needs_warnings = {
+    "sys_req_without_parent": "type == 'sys_req' and len(links) == 0",
+    "test_without_sys_req":   "type == 'test_spec' and len(links) == 0",
+}
+
+needs_build_json = True
